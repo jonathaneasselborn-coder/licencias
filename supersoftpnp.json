@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T19:29:29",
+ "actualizado": "2026-12-09T17:24:22",
  "anuladas": [
   "57fe4feb2dde151a29a6346f55792ca0dddd1c78e0463847ecd3fea823692d72",
   "c87729a58ae7f7dfe92d2a2c16c0b6967814fe8c218488749a81edb8c3b5190c"
@@ -10,7 +10,7 @@
  "canal": "supersoftpnp",
  "licencias": {
   "4abdba260d34394d2d24450e667f48cd44648f32f6681883dd43dbcda5b54fde": "20270201-5A52-1862-B61C-C72B",
-  "4f8e903d48444eb737d06d7a8fd4c48130eedde98cd7ae82a5f2f3410b8435b9": "20261216-0C80-FF03-A023-89D7",
+  "4f8e903d48444eb737d06d7a8fd4c48130eedde98cd7ae82a5f2f3410b8435b9": "20261231-D91C-E3FE-13F8-A820",
   "748139bec8ee5dc1dc06603621dd57f6b3f446afd41a076db92743eb28b9cc74": "20261218-CF54-1142-EF0F-1DAB"
  },
  "reportes": "https://script.google.com/macros/s/AKfycbyXb88Fy-JPuBNxeTdX5EP5c37D2yhwym01Tq0lyuEzA3EANRNtUHQ4kh-ATdNhcmwpgQ/exec"
